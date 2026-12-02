@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="bgGlow1" cx="25%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#1e1b4b" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#070612" stop-opacity="1"/>
+    </radialGradient>
+    <radialGradient id="bgGlow2" cx="78%" cy="65%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#312e81" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#070612" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="techGrid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="#6366f1" stroke-width="0.7" stroke-opacity="0.16"/>
+    </pattern>
+  </defs>
+  <rect width="1920" height="1080" fill="#070612"/>
+  <rect width="1920" height="1080" fill="url(#bgGlow1)"/>
+  <rect width="1920" height="1080" fill="url(#bgGlow2)"/>
+  <rect width="1920" height="1080" fill="url(#techGrid)"/>
+  <g stroke="#38bdf8" stroke-opacity="0.18" stroke-width="1.2" fill="none">
+    <path d="M 120 820 L 420 620 L 760 700 L 1120 420 L 1480 540 L 1800 280"/>
+    <path d="M 240 260 L 580 390 L 920 220 L 1280 360 L 1640 190"/>
+    <path d="M 420 620 L 580 390 M 760 700 L 920 220 M 1120 420 L 1280 360"/>
+  </g>
+  <g fill="#818cf8" fill-opacity="0.55">
+    <circle cx="420" cy="620" r="4"/>
+    <circle cx="760" cy="700" r="4"/>
+    <circle cx="1120" cy="420" r="5"/>
+    <circle cx="1480" cy="540" r="4"/>
+    <circle cx="580" cy="390" r="4"/>
+    <circle cx="920" cy="220" r="5"/>
+    <circle cx="1280" cy="360" r="4"/>
+  </g>
+</svg>

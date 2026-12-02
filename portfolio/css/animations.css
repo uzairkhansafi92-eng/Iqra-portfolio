@@ -1,0 +1,210 @@
+/* =========================================================
+   animations.css — GSAP-driven animation base states
+   & CSS-only animations and transitions
+   ========================================================= */
+
+/* ─────────────────────────────────────────────────────────
+   Hero Name Gradient Animation
+   ───────────────────────────────────────────────────────── */
+.hero__name {
+  background-size: 200% 200%;
+  animation: gradient-shift 6s ease-in-out infinite;
+}
+
+@keyframes gradient-shift {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ─────────────────────────────────────────────────────────
+   Shimmer Effect (for loading states or card hovers)
+   ───────────────────────────────────────────────────────── */
+@keyframes shimmer {
+  0%   { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(255,255,255,0.0) 0%,
+    rgba(255,255,255,0.08) 50%,
+    rgba(255,255,255,0.0) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite;
+}
+
+/* ─────────────────────────────────────────────────────────
+   Service Card Hover — Gradient Border
+   ───────────────────────────────────────────────────────── */
+.service-card {
+  --border-angle: 0deg;
+  transition:
+    transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1),
+    box-shadow 0.5s ease,
+    border-color 0.3s ease;
+}
+
+/* ─────────────────────────────────────────────────────────
+   Project Card — Tilt / Hover Glow
+   ───────────────────────────────────────────────────────── */
+.project-card {
+  transform-style: preserve-3d;
+}
+
+.project-card__body {
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover .project-card__body {
+  transform: translateZ(10px);
+}
+
+/* ─────────────────────────────────────────────────────────
+   Floating Animation Classes
+   ───────────────────────────────────────────────────────── */
+.float-anim-1 { animation: float-y-sm 4s ease-in-out infinite; }
+.float-anim-2 { animation: float-y-sm 5s ease-in-out infinite 1s; }
+.float-anim-3 { animation: float-y-sm 6s ease-in-out infinite 2s; }
+
+@keyframes float-y-sm {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-10px); }
+}
+
+/* ─────────────────────────────────────────────────────────
+   Hero Stats Counter — number reveal
+   ───────────────────────────────────────────────────────── */
+.stat__number {
+  display: inline-block;
+  transition: opacity 0.3s ease;
+}
+
+/* ─────────────────────────────────────────────────────────
+   Nav link underline animation
+   ───────────────────────────────────────────────────────── */
+.nav__link::after {
+  transition:
+    left 0.3s cubic-bezier(0.34, 1.56, 0.64, 1),
+    right 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* ─────────────────────────────────────────────────────────
+   Button Ripple Effect (via JS class)
+   ───────────────────────────────────────────────────────── */
+.btn {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn__ripple {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.3);
+  transform: scale(0);
+  animation: ripple 0.6s linear;
+  pointer-events: none;
+}
+
+@keyframes ripple {
+  to { transform: scale(4); opacity: 0; }
+}
+
+/* ─────────────────────────────────────────────────────────
+   Loader Spinner (subtle rotation on progress bar glow)
+   ───────────────────────────────────────────────────────── */
+.loader__progress {
+  position: relative;
+  overflow: hidden;
+}
+
+.loader__progress::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+  animation: loader-shine 1s ease infinite;
+}
+
+@keyframes loader-shine {
+  0%   { transform: translateX(-100%); }
+  100% { transform: translateX(200%); }
+}
+
+/* ─────────────────────────────────────────────────────────
+   Hero Grid Fade Animation
+   ───────────────────────────────────────────────────────── */
+.hero__grid {
+  animation: grid-fade-in 2s ease-out forwards;
+}
+
+@keyframes grid-fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* ─────────────────────────────────────────────────────────
+   Tool Chip Stagger (applied via JS)
+   ───────────────────────────────────────────────────────── */
+.tool-chip.animated {
+  animation: chip-pop 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+@keyframes chip-pop {
+  from { opacity: 0; transform: scale(0.8) translateY(5px); }
+  to   { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+/* ─────────────────────────────────────────────────────────
+   Section Dark Background Animated Gradient
+   ───────────────────────────────────────────────────────── */
+.section--dark {
+  background: linear-gradient(
+    135deg,
+    var(--clr-bg-dark) 0%,
+    #110f22 50%,
+    var(--clr-bg-dark) 100%
+  );
+}
+
+/* ─────────────────────────────────────────────────────────
+   Hero Visual Ring Pulse
+   ───────────────────────────────────────────────────────── */
+.hero__profile-frame {
+  will-change: transform, box-shadow;
+}
+
+.tech-float__svg {
+  transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.tech-float:hover .tech-float__svg {
+  transform: rotate(-4deg) scale(1.06);
+}
+
+/* ─────────────────────────────────────────────────────────
+   Contact Form Submit Button — Loading State
+   ───────────────────────────────────────────────────────── */
+.btn.loading .btn__text::after {
+  content: '...';
+  animation: loading-dots 1s step-start infinite;
+}
+
+@keyframes loading-dots {
+  0%   { content: '.'; }
+  33%  { content: '..'; }
+  66%  { content: '...'; }
+  100% { content: '.'; }
+}
+
+/* ─────────────────────────────────────────────────────────
+   Stagger Delay Utilities (data-delay drives GSAP)
+   ───────────────────────────────────────────────────────── */
+[data-delay="0"]   { --stagger-delay: 0ms; }
+[data-delay="100"] { --stagger-delay: 100ms; }
+[data-delay="200"] { --stagger-delay: 200ms; }
+[data-delay="300"] { --stagger-delay: 300ms; }
+[data-delay="400"] { --stagger-delay: 400ms; }
+[data-delay="500"] { --stagger-delay: 500ms; }

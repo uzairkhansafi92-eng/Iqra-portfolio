@@ -1,0 +1,17 @@
+Stock photography and video are used only as illustrative portfolio imagery.
+The profile photographs are not photos of Iqra Khan Safi and should be replaced
+with her own image when one is provided.
+
+Pexels photographs:
+- hero-developer-placeholder.jpg: https://images.pexels.com/photos/3862599/pexels-photo-3862599.jpeg
+- about-developer-workspace.jpg: https://images.pexels.com/photos/12902899/pexels-photo-12902899.jpeg
+- workspace-dual-monitor.jpg: https://images.pexels.com/photos/3861958/pexels-photo-3861958.jpeg
+- workspace-code-laptop.jpg: https://images.pexels.com/photos/1181279/pexels-photo-1181279.jpeg
+- workspace-multimonitor.jpg: https://images.pexels.com/photos/12899165/pexels-photo-12899165.jpeg
+- inspiration-engineer-coding.jpg: https://images.pexels.com/photos/3861951/pexels-photo-3861951.jpeg
+- inspiration-late-night-coding.jpg: https://images.pexels.com/photos/5473309/pexels-photo-5473309.jpeg
+- inspiration-desktop-engineer.jpg: https://images.pexels.com/photos/12903294/pexels-photo-12903294.jpeg
+- tech-network-poster.jpg: https://images.pexels.com/videos/3129671/free-video-3129671.jpg
+
+Pexels technology background video, by Pressmaster:
+https://videos.pexels.com/video-files/3129671/3129671-hd_1920_1080_30fps.mp4
